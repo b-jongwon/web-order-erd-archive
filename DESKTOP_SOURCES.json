@@ -1,0 +1,22 @@
+{
+  "id": "ACT-021",
+  "checked": "2026-12-29",
+  "upstream": [
+    {
+      "source": "personal report or exercise",
+      "activity": "ACT-021",
+      "date_checked": "2026-12-29",
+      "original_commit": null,
+      "evidence": "주문 모델 원본 도면에서 학습용 SQL로 재구성"
+    }
+  ],
+  "files": {
+    "DESKTOP.md": "8b18ec2a47fecc6223307d17bbe0599b4438166cfbf14a17d61ef701fc600074",
+    "PROJECT_HISTORY.md": "4ccd8876e53bb4a6da1a352d12c45ffd11f0e6b7bf29365a1c062d94f047bf54",
+    "README-check.md": "3d2924bbfe8c10e3afbc488196cac452795c9ccfcdf8ccca7bcb990d2f068f2f",
+    "README.md": "769b309040d56810da27440a71c4a68992da3ea49e3c1980525d0266ec5bf1e4",
+    "SOURCES.json": "87efaee83c3dbd67d5cca8e728d33df8dcdf5a728c1384ddd32ad933dd90f725",
+    "verify.py": "7e6d4d4b420495de4b503ed53ac02d993ef6ab20c331a706944bb5cf1713cb2c",
+    "web-order.sql": "07a4cc10add28901db25fda3865ddf44434dc23b5ce8da5f372b8064bd2d3e23"
+  }
+}
